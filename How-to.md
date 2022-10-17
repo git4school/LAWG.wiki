@@ -11,3 +11,7 @@ In your Github Classroom repository, you have to :
   - `questions` : all the questions to be answered in the lab topic
   - `groups` : the TP groups you manage (currently useless, it is not useful to fill it more than with an empty list)
 - Adapt the TP subject if necessary to indicate to "fix" each question with the subject
+- Add an introduction to explain the script in the worksheet, how it works and some safety instructions:
+  - Do not close the script other than with the `exit` command
+  - Do not modify the repository without having the script open (changes made outside the script will be deleted when it is launched)
+  - Don't forget to pull before launching the script if there are possible changes elsewhere
